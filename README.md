@@ -1,3 +1,4 @@
+[alternative](https://greasyfork.org/en/scripts/572856-universal-domain-redirect)
 # MegaCloudFixFireFox
 
 A Firefox extension that redirects all requests from `megacloud.blog` to `megacloud.tv`.
