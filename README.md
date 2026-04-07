@@ -1,3 +1,5 @@
+[alternative](https://greasyfork.org/en/scripts/572856-universal-domain-redirect
+i made a good enough fix you can run on any browser with tampermonkey or violent monkey)
 # MegaCloudFixFireFox
 
 A Firefox extension that redirects all requests from `megacloud.blog` to `megacloud.tv`.
